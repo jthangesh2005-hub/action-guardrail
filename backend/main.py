@@ -220,3 +220,15 @@ def reject_request(request_id: int, db: Session = Depends(get_db)):
     db.commit()
 
     return {"message": "Request rejected"}
+@app.get("/")
+def root():
+    return {
+        "message": "Action Guardrail API is running successfully."
+    }
+
+
+@app.get("/health")
+def health():
+    return {
+        "status": "healthy"
+    }

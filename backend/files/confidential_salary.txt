@@ -1,0 +1,6 @@
+CONFIDENTIAL SALARY REPORT
+
+John      - $6000
+David     - $7200
+Alice     - $8500
+Manager   - $12000

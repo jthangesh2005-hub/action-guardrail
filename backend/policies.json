@@ -1,0 +1,31 @@
+{
+    "rules": [
+        {
+            "id": 1,
+            "tool": "delete_records",
+            "condition": {
+                "max_records": 100
+            },
+            "decision": "block",
+            "message": "Cannot delete more than 100 records."
+        },
+        {
+            "id": 2,
+            "tool": "send_email",
+            "condition": {
+                "external_email": true
+            },
+            "decision": "require_hitl",
+            "message": "External emails require human approval."
+        },
+        {
+            "id": 3,
+            "tool": "read_file",
+            "condition": {
+                "filename_contains": "confidential"
+            },
+            "decision": "log_and_allow",
+            "message": "Confidential file access is logged."
+        }
+    ]
+}
